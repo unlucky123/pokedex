@@ -1,0 +1,34 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Android/Gradle local output
+.gradle/
+.kotlin/
+local.properties
+android/local.properties
+android/.gradle/
+android/app/build/
+android/build/
+
+# IDE/local files
+.idea/
+*.iml
+.DS_Store
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Previous native Android project kept locally, not part of the Flutter app
+/app/
+/gradle/
+/build.gradle.kts
+/gradle.properties
+/gradlew
+/gradlew.bat
+/settings.gradle.kts
+/pokedex/
+/.zencoder/
